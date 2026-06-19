@@ -1,0 +1,29 @@
+{
+  "name": "oa-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "企业OA管理系统 - Vue3 + Vite + Pinia + Supabase + TailwindCSS",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.18.0",
+    "@supabase/supabase-js": "^2.108.2",
+    "@tailwindcss/vite": "^4.3.1",
+    "@vueuse/core": "^14.3.0",
+    "autoprefixer": "^10.5.0",
+    "dayjs": "^1.11.21",
+    "pinia": "^3.0.4",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.1",
+    "vue": "^3.5.34",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "vite": "^8.0.12"
+  }
+}
